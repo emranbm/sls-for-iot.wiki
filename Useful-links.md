@@ -1,1 +1,4 @@
-- [List of all MQTT client libraries](https://mqtt.org/software/)
+- [List of all MQTT-related softwares](https://mqtt.org/software/)
+  - Brokers
+  - Clients
+  - etc.
