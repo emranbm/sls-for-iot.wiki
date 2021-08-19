@@ -2,3 +2,4 @@
   - Brokers
   - Clients
   - etc.
+- [Famous algorithms of memory allocation](https://www.geeksforgeeks.org/partition-allocation-methods-in-memory-management/)
